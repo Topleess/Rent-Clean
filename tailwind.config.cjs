@@ -12,4 +12,10 @@ module.exports = {
   },
   plugins: [],
   darkMode: 'class',
+  variants: {
+    extend: {
+      opacity: ['disabled'],
+      cursor: ['disabled'],
+    },
+  },
 } 
